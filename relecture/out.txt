@@ -1,0 +1,82 @@
+selftest 1.3135093013261212e-09 2.7458440854388755e-08
+table entries 113
+
+340_0.525 table=1321.0470761887 Eref-table=-1.8e-08 gain=1.2404e-06 gain_vs_polishedref=1.2404e-06 dsort=9.76e-04 nd=336
+  ref (340, 340) E=1321.04707617067 surf 1.1e-10 over 2.1e-12 dmin 0.1350 g 1.4e-07 | pol dE 1.8e-08 g 6.2e-13 move 4.9e-08 nact 92 lam [-1.14983088e-12  5.77509661e-03  1.69705547e-02]
+  our (340, 340) E=1321.04707494829 surf 1.9e-16 over -2.8e-17 dmin 0.1350 g 6.8e-12 | pol dE 9.2e-14 g 8.5e-13 move 5.6e-11 nact 92 lam [-3.07342191e-13  5.74998222e-03  1.68549043e-02]
+
+350_0.7 table=1505.1815697812 Eref-table=-8.1e-08 gain=2.7574e-01 gain_vs_polishedref=2.7574e-01 dsort=3.46e-01 nd=350
+  ref (350, 350) E=1505.18156970070 surf 9.2e-11 over 2.9e-11 dmin 0.1267 g 1.3e-07 | pol dE 8.1e-08 g 6.1e-13 move 9.9e-10 nact 97 lam [4.89602455e-13 1.83760151e-01 3.74142250e-01]
+  our (350, 350) E=1504.90583036054 surf 2.4e-16 over 3.4e-17 dmin 0.1290 g 5.7e-12 | pol dE -8.1e-14 g 5.4e-13 move 6.0e-13 nact 96 lam [1.53554946e-12 2.60196229e-01 5.28926659e-01]
+
+350_0.8 table=1719.6074294923 Eref-table=1.6e-07 gain=1.8389e-02 gain_vs_polishedref=1.8389e-02 dsort=4.72e-01 nd=350
+  ref (350, 350) E=1719.60742965564 surf 9.7e-11 over -4.8e-11 dmin 0.1200 g 2.0e-07 | pol dE -1.6e-07 g 7.8e-13 move 7.7e-08 nact 103 lam [1.20620106e-12 2.44667082e-03 4.18535923e-03]
+  our (350, 350) E=1719.58904034925 surf 2.0e-16 over -3.8e-17 dmin 0.1200 g 2.9e-07 | pol dE -3.6e-12 g 6.9e-13 move 7.1e-06 nact 104 lam [-6.00588899e-13  1.37048350e-03  2.20859451e-03]
+
+360_0.8 table=1852.8202382723 Eref-table=2.1e-07 gain=8.8527e-02 gain_vs_polishedref=8.8527e-02 dsort=5.45e-01 nd=360
+  ref (360, 360) E=1852.82023848525 surf 9.2e-11 over -4.8e-11 dmin 0.1212 g 1.9e-07 | pol dE -2.1e-07 g 8.4e-13 move 9.9e-07 nact 102 lam [3.85286421e-13 9.83184369e-04 1.63344148e-02]
+  our (360, 360) E=1852.73171167500 surf 2.1e-16 over -3.8e-17 dmin 0.1191 g 8.9e-12 | pol dE 1.1e-13 g 7.8e-13 move 1.6e-11 nact 104 lam [-1.00287630e-11 -1.03276611e-13  1.50241086e-02]
+
+375_0.5 table=1722.2476495635 Eref-table=-8.2e-08 gain=1.1471e-01 gain_vs_polishedref=1.1471e-01 dsort=4.85e-02 nd=375
+  ref (375, 375) E=1722.24764948172 surf 1.2e-10 over 3.8e-11 dmin 0.1236 g 2.6e-07 | pol dE 8.2e-08 g 7.0e-13 move 1.0e-09 nact 100 lam [-3.87590296e-13  3.44090929e-01  1.04555371e+00]
+  our (375, 375) E=1722.13293535747 surf 1.5e-16 over -6.4e-17 dmin 0.1234 g 6.1e-12 | pol dE -2.8e-14 g 7.7e-13 move 9.6e-12 nact 100 lam [8.78980048e-14 4.55210744e-02 2.18526847e-01]
+
+375_0.8 table=2060.4375911209 Eref-table=2.1e-07 gain=1.7852e-01 gain_vs_polishedref=1.7852e-01 dsort=6.01e-01 nd=375
+  ref (375, 375) E=2060.43759133021 surf 9.8e-11 over -4.8e-11 dmin 0.1168 g 1.9e-07 | pol dE -2.1e-07 g 7.2e-13 move 7.7e-09 nact 105 lam [-1.31652675e-12  1.09408372e-02  2.24339937e-02]
+  our (375, 375) E=2060.25906663146 surf 2.3e-16 over -3.8e-17 dmin 0.1168 g 1.1e-11 | pol dE 1.4e-13 g 7.5e-13 move 7.1e-12 nact 106 lam [-2.50216514e-14  3.41759216e-02  5.59851467e-02]
+
+400_0.5 table=2040.5781353982 Eref-table=-7.7e-08 gain=1.4917e-02 gain_vs_polishedref=1.4917e-02 dsort=5.94e-02 nd=400
+  ref (400, 400) E=2040.57813532084 surf 1.3e-10 over 3.8e-11 dmin 0.1187 g 2.5e-07 | pol dE 7.7e-08 g 8.2e-13 move 2.3e-09 nact 104 lam [4.20413704e-13 1.63096761e-01 5.78660944e-01]
+  our (400, 400) E=2040.56321806547 surf 1.6e-16 over -6.4e-17 dmin 0.1187 g 6.1e-12 | pol dE -2.3e-14 g 9.5e-13 move 2.6e-13 nact 104 lam [2.20832216e-13 3.02737152e-01 1.10315816e+00]
+
+400_0.55 table=2030.2903592698 Eref-table=-7.4e-09 gain=1.6304e-02 gain_vs_polishedref=1.6304e-02 dsort=5.00e-01 nd=400
+  ref (400, 400) E=2030.29035926239 surf 1.0e-10 over 7.4e-12 dmin 0.1196 g 1.9e-07 | pol dE 7.4e-09 g 7.0e-13 move 5.9e-09 nact 103 lam [2.24403829e-13 4.33288043e-02 1.98394165e-01]
+  our (400, 400) E=2030.27405493311 surf 2.3e-16 over 6.5e-17 dmin 0.1196 g 9.3e-12 | pol dE 6.3e-13 g 7.2e-13 move 1.6e-11 nact 104 lam [3.91381372e-13 4.06037817e-02 1.65343288e-01]
+
+400_0.625 table=2051.0557983980 Eref-table=-8.5e-08 gain=1.1400e-03 gain_vs_polishedref=1.1400e-03 dsort=6.74e-03 nd=400
+  ref (400, 400) E=2051.05579831327 surf 8.6e-11 over 2.3e-11 dmin 0.1195 g 2.4e-07 | pol dE 8.5e-08 g 8.7e-13 move 1.0e-08 nact 104 lam [1.33560280e-12 3.42950127e-02 7.79571391e-02]
+  our (400, 400) E=2051.05465835374 surf 1.7e-16 over -6.7e-17 dmin 0.1195 g 7.6e-12 | pol dE -2.2e-13 g 7.3e-13 move 8.5e-12 nact 104 lam [7.40553452e-13 3.71309754e-02 9.20730204e-02]
+
+450_0.525 table=2761.2981958223 Eref-table=-4.2e-08 gain=1.1895e-01 gain_vs_polishedref=1.1895e-01 dsort=3.68e-02 nd=449
+  ref (450, 450) E=2761.29819577988 surf 1.1e-10 over 2.1e-12 dmin 0.1100 g 3.4e-07 | pol dE 4.2e-08 g 9.4e-13 move 2.8e-09 nact 112 lam [-1.64493419e-12  2.03334704e-01  6.53456958e-01]
+  our (450, 450) E=2761.17924802967 surf 2.3e-16 over -2.8e-17 dmin 0.1101 g 4.5e-12 | pol dE 2.2e-13 g 1.1e-12 move 7.9e-13 nact 112 lam [2.48329111e-12 5.24851149e-01 1.36497516e+00]
+
+450_0.55 table=2757.0963312529 Eref-table=-2.3e-08 gain=1.7721e-02 gain_vs_polishedref=1.7721e-02 dsort=6.13e-02 nd=449
+  ref (450, 450) E=2757.09633122994 surf 1.2e-10 over 7.4e-12 dmin 0.1105 g 2.4e-07 | pol dE 2.3e-08 g 1.1e-12 move 7.1e-10 nact 112 lam [-5.84066131e-12  7.64328993e-01  2.46741768e+00]
+  our (450, 450) E=2757.07861039213 surf 2.2e-16 over 6.5e-17 dmin 0.1106 g 6.1e-12 | pol dE 8.1e-13 g 9.9e-13 move 2.5e-13 nact 112 lam [-2.53042032e-12  8.16015522e-01  2.70214991e+00]
+
+450_0.8 table=3298.4191791529 Eref-table=3.2e-07 gain=6.0236e-02 gain_vs_polishedref=6.0236e-02 dsort=7.88e-02 nd=450
+  ref (450, 450) E=3298.41917947211 surf 9.9e-11 over -4.8e-11 dmin 0.1033 g 2.8e-07 | pol dE -3.2e-07 g 9.6e-13 move 1.5e-09 nact 120 lam [2.04541939e-12 2.31756807e-01 3.36617194e-01]
+  our (450, 450) E=3298.35894281343 surf 2.5e-16 over -3.8e-17 dmin 0.1032 g 9.4e-12 | pol dE 2.2e-13 g 1.4e-12 move 2.0e-11 nact 120 lam [3.77575748e-12 2.43487638e-02 5.23965859e-02]
+
+500_0.7 table=3797.3088467369 Eref-table=-1.5e-07 gain=3.5979e-02 gain_vs_polishedref=3.5979e-02 dsort=2.03e-02 nd=500
+  ref (500, 500) E=3797.30884659002 surf 8.7e-11 over 2.9e-11 dmin 0.1017 g 3.0e-07 | pol dE 1.5e-07 g 1.3e-12 move 3.3e-09 nact 122 lam [3.76382599e-12 1.08625816e-01 1.74541905e-01]
+  our (500, 500) E=3797.27286818211 surf 2.5e-16 over 3.4e-17 dmin 0.1017 g 6.5e-12 | pol dE -2.1e-13 g 1.3e-12 move 2.1e-12 nact 122 lam [1.19890924e-12 1.40256428e-01 1.95225317e-01]
+
+550_0.55 table=4593.3641571444 Eref-table=-3.5e-08 gain=1.3030e-02 gain_vs_polishedref=1.3030e-02 dsort=2.72e-02 nd=550
+  ref (550, 550) E=4593.36415710925 surf 1.2e-10 over 7.4e-12 dmin 0.0973 g 4.2e-07 | pol dE 3.5e-08 g 1.9e-12 move 2.8e-09 nact 128 lam [-3.71674913e-13  9.62022845e-02  3.73273383e-01]
+  our (550, 550) E=4593.35112690316 surf 2.1e-16 over 6.5e-17 dmin 0.0972 g 7.5e-12 | pol dE 1.3e-12 g 2.1e-12 move 1.6e-12 nact 128 lam [1.97949990e-12 1.19529538e-01 4.55155009e-01]
+
+550_0.575 table=4597.8720316505 Eref-table=-3.8e-08 gain=1.9803e-01 gain_vs_polishedref=1.9803e-01 dsort=9.82e-02 nd=549
+  ref (550, 550) E=4597.87203161281 surf 1.1e-10 over 1.0e-11 dmin 0.0966 g 3.2e-07 | pol dE 3.8e-08 g 1.4e-12 move 4.1e-10 nact 127 lam [3.10974708e-12 8.53247422e-01 2.18664648e+00]
+  our (550, 550) E=4597.67400639976 surf 2.3e-16 over 1.7e-17 dmin 0.0965 g 8.2e-12 | pol dE -2.6e-13 g 1.8e-12 move 2.1e-13 nact 127 lam [2.94886338e-12 7.73400915e-01 2.09408335e+00]
+
+550_0.7 table=4824.9876536970 Eref-table=-2.1e-07 gain=3.3952e-04 gain_vs_polishedref=3.3952e-04 dsort=9.01e-03 nd=550
+  ref (550, 550) E=4824.98765349160 surf 9.5e-11 over 2.9e-11 dmin 0.0958 g 4.7e-07 | pol dE 2.1e-07 g 1.6e-12 move 1.2e-08 nact 130 lam [-1.12724406e-12  4.34932963e-02  6.56762441e-02]
+  our (550, 550) E=4824.98731417985 surf 2.3e-16 over 3.4e-17 dmin 0.0958 g 7.2e-12 | pol dE -2.6e-13 g 1.9e-12 move 1.3e-12 nact 130 lam [-5.90663137e-13  4.02814628e-02  5.57337160e-02]
+
+550_0.8 table=5463.5477761936 Eref-table=5.1e-07 gain=1.0711e-01 gain_vs_polishedref=1.0711e-01 dsort=1.81e-02 nd=550
+  ref (550, 550) E=5463.54777670779 surf 9.7e-11 over -4.8e-11 dmin 0.0913 g 4.9e-07 | pol dE -5.1e-07 g 1.7e-12 move 2.4e-08 nact 136 lam [7.63348485e-13 2.93458879e-02 7.16300850e-02]
+  our (550, 550) E=5463.44066162476 surf 2.4e-16 over -3.8e-17 dmin 0.0913 g 7.3e-11 | pol dE 3.4e-13 g 1.8e-12 move 1.6e-08 nact 136 lam [-5.31569825e-12  9.23290714e-05  2.25953577e-02]
+
+600_0.525 table=5718.1547773799 Eref-table=-6.9e-08 gain=2.7264e-02 gain_vs_polishedref=2.7264e-02 dsort=3.20e-02 nd=600
+  ref (600, 600) E=5718.15477731091 surf 1.2e-10 over 2.1e-12 dmin 0.0918 g 4.7e-07 | pol dE 6.9e-08 g 2.3e-12 move 4.7e-10 nact 134 lam [-2.91486280e-12  2.25753013e-01  3.88702612e-01]
+  our (600, 600) E=5718.12751291007 surf 2.1e-16 over -2.8e-17 dmin 0.0918 g 6.6e-12 | pol dE 4.2e-13 g 2.3e-12 move 2.4e-12 nact 134 lam [-5.94291283e-12  2.61551635e-01  6.88246347e-01]
+
+600_0.575 table=5713.6553066387 Eref-table=-7.8e-08 gain=9.5536e-03 gain_vs_polishedref=9.5536e-03 dsort=9.60e-03 nd=600
+  ref (600, 600) E=5713.65530656066 surf 1.1e-10 over 1.0e-11 dmin 0.0929 g 4.4e-07 | pol dE 7.8e-08 g 2.2e-12 move 7.7e-09 nact 134 lam [2.88775948e-13 4.45331437e-02 1.45749112e-01]
+  our (600, 600) E=5713.64575302189 surf 2.4e-16 over 1.7e-17 dmin 0.0930 g 5.0e-12 | pol dE -3.0e-13 g 2.6e-12 move 2.1e-12 nact 134 lam [5.65839042e-12 5.39634342e-02 1.57197067e-01]
+
+600_0.7 table=5994.8063773555 Eref-table=-2.3e-07 gain=5.8531e-02 gain_vs_polishedref=5.8531e-02 dsort=1.87e-02 nd=600
+  ref (600, 600) E=5994.80637712347 surf 9.8e-11 over 2.9e-11 dmin 0.0914 g 3.8e-07 | pol dE 2.3e-07 g 1.8e-12 move 1.6e-08 nact 136 lam [-7.62452167e-14  3.75783370e-02  1.28795034e-01]
+  our (600, 600) E=5994.74784594378 surf 2.3e-16 over 3.4e-17 dmin 0.0914 g 6.2e-12 | pol dE -2.7e-13 g 2.8e-12 move 3.7e-12 nact 136 lam [3.42649520e-12 7.57313438e-02 1.31108149e-01]
