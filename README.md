@@ -15,4 +15,4 @@ What is not claimed:
 
 Check: `pip install numpy mpmath; python3 verif.py configurations cambridge.tsv` (about 90 s).
 
-Found with AI assistance (Claude); checked by a second, separately written program (`relecture/`, output in `out.txt`; to rerun it, save the Cambridge table as `relecture/table.html` and its xyz files in `relecture/ref/`).
+Found with AI assistance (Claude); checked by a second, separately written program (`relecture/`).
