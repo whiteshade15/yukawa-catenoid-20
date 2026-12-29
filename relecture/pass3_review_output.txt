@@ -1,0 +1,209 @@
+====================================================================================================
+RELECTURE ADVERSE INDEPENDANTE -- passe 3 --  2026-12-28 23:06:27
+numpy 2.5.3 | mpmath 1.4.1 | dps = 40 | backend python
+====================================================================================================
+
+[1] TABLE : 113 lignes lues dans passe3/table_cambridge_2026-12-28.html ; nombre de <TABLE> : 2 (catenoides, onduloides ; seule la premiere est lue)
+    cles (N,c) distinctes : 113 ; doublons : 0
+    A1 N=500 c=0.7 : table=3797.3088467369 (annonce 3797.3088467369) lien xyz=0.70.500.xyz (attendu 0.70.500.xyz) occurrences de la valeur dans la page=1 -> OK
+    A2 N=550 c=0.525 : table=4600.1780500792 (annonce 4600.1780500792) lien xyz=0.525.550.xyz (attendu 0.525.550.xyz) occurrences de la valeur dans la page=1 -> OK
+    A3 N=550 c=0.7 : table=4824.9876536970 (annonce 4824.9876536970) lien xyz=0.70.550.xyz (attendu 0.70.550.xyz) occurrences de la valeur dans la page=1 -> OK
+    A4 N=600 c=0.525 : table=5718.1547773799 (annonce 5718.1547773799) lien xyz=0.525.600.xyz (attendu 0.525.600.xyz) occurrences de la valeur dans la page=1 -> OK
+
+[2-3] ENERGIES mpmath 40 chiffres (27 s). 'brut' = coordonnees du fichier ; 'certifie' = z tronque a [-zm,zm] et r recalcule = c cosh(z/c).
+
+----------------------------------------------------------------------------------------------------
+A1 : N=500 c=0.7  zm=0.6269116696709830756867409
+  candidat  N_annonce=500 N_lu=500  commentaire: E= 3797.2285854362931 c= 0.69999999999999996
+            residu surface max=2.883e-16  max(|z|-zm)=+3.431e-17  max(r)-1=+5.617e-17  d_min=0.101655 (2e plus petite 0.101655)
+            E_brut    =3797.22858543629407072288
+            E_certifie=3797.2285854362942813027  (certifie-brut=+2.11e-13; float64-certifie=-1.65e-12)
+  cambridge N_annonce=500 N_lu=500  commentaire: Energy of minimum      1=     3797.3088467369 first found at step     
+            residu surface max=8.696e-11  max(|z|-zm)=+2.902e-11  max(r)-1=+6.021e-11  d_min=0.101694 (2e plus petite 0.101805)
+            E_brut    =3797.30884659001764838589
+            E_certifie=3797.30884673687960226061  (certifie-brut=+1.47e-07; float64-certifie=-1.63e-12)
+  27/12     N_annonce=500 N_lu=500  commentaire: E= 3797.2728681821122 c= 0.69999999999999996
+            residu surface max=2.525e-16  max(|z|-zm)=+3.431e-17  max(r)-1=+6.777e-17  d_min=0.101666 (2e plus petite 0.101796)
+            E_brut    =3797.27286818211189630479
+            E_certifie=3797.272868182112101743  (certifie-brut=+2.05e-13; float64-certifie=-1.69e-12)
+  Cambridge recalcule - table = -1.469e-07   (certifie - table = -2.040e-11)
+  CANDIDAT : E (10 dec.) brut=3797.2285854363 certifie=3797.2285854363  annonce=3797.2285854363  ecart brut-annonce=-5.93e-12
+  table - candidat(certifie) = 0.080261   (annonce 0.080261)   Cambridge recalcule - candidat = 0.080261
+  valeur 27/12 - candidat = 0.044283   (annonce 0.044283)   table - valeur 27/12 = 0.035979
+  [4] gradient tangent (unites d'arc) : max|g_theta|=6.960e-12  max|g_meridien| points libres=9.412e-13  violation au bord=0.000e+00
+      points au bord : haut=61 bas=61  multiplicateurs min=71.6060 max=81.1868 somme=9216.361
+      hessien projete (878 variables, 122 z fixes au bord, 0 faiblement actifs) : 5 plus petites v.p. = -3.402e-14 +1.746e-01 +2.477e-01 +6.044e-01 +1.265e+00  max=6.84e+03
+      (controle hessien analytique vs differences finies : err rel 4.2e-09, asymetrie 4.5e-13; 1 v.p. nulle attendue = rotation autour de l'axe)
+      reference Cambridge (fichier a 10 decimales) : max|g_theta|=3.040e-07 max|g_mer| libres=1.870e-07 bord haut/bas=61/61
+  structure candidat vs cambridge: max|ecart distances triees|=0.0143 rms=0.00130 ; max|ecart z tries| (min sur z->-z)=0.0801
+            meilleur appariement (rotation + reflexions) : 96.2 % des points a moins de 0.25a (a=0.1204), deplacement median=0.0185, 4 points a plus de 0.5a
+  structure candidat vs 27/12    : max|ecart distances triees|=0.0095 rms=0.00090 ; max|ecart z tries| (min sur z->-z)=0.0797
+            meilleur appariement (rotation + reflexions) : 94.0 % des points a moins de 0.25a (a=0.1204), deplacement median=0.0131, 6 points a plus de 0.5a
+  coordinences candidat : bord haut/bas=61/61  interieur {5: 16, 6: 302, 7: 60}  bord {3: 44, 4: 78}
+  coordinences cambridge: bord haut/bas=61/61  interieur {5: 17, 6: 301, 7: 60}  bord {3: 43, 4: 79}
+  coordinences 27/12    : bord haut/bas=61/61  interieur {5: 17, 6: 301, 7: 60}  bord {3: 43, 4: 79}
+
+----------------------------------------------------------------------------------------------------
+A2 : N=550 c=0.525  zm=0.6615725949978930279903904
+  candidat  N_annonce=550 N_lu=550  commentaire: E= 4600.1656470987136 c= 0.52500000000000002
+            residu surface max=1.948e-16  max(|z|-zm)=-2.799e-17  max(r)-1=+5.997e-17  d_min=0.096553 (2e plus petite 0.096820)
+            E_brut    =4600.16564709870827249377
+            E_certifie=4600.16564709870872022174  (certifie-brut=+4.48e-13; float64-certifie=-5.43e-13)
+  cambridge N_annonce=550 N_lu=550  commentaire: Energy of minimum      1=     4600.1780500792 first found at step    1
+            residu surface max=1.179e-10  max(|z|-zm)=+2.107e-12  max(r)-1=+5.890e-11  d_min=0.096558 (2e plus petite 0.096821)
+            E_brut    =4600.17805010135617949117
+            E_certifie=4600.17805007919059506708  (certifie-brut=-2.22e-08; float64-certifie=-4.52e-13)
+  Cambridge recalcule - table = +2.216e-08   (certifie - table = -9.405e-12)
+  CANDIDAT : E (10 dec.) brut=4600.1656470987 certifie=4600.1656470987  annonce=4600.1656470987  ecart brut-annonce=+8.27e-12
+  table - candidat(certifie) = 0.012403   (annonce 0.012403)   Cambridge recalcule - candidat = 0.012403
+  [4] gradient tangent (unites d'arc) : max|g_theta|=4.970e-12  max|g_meridien| points libres=2.213e-12  violation au bord=0.000e+00
+      points au bord : haut=64 bas=64  multiplicateurs min=74.8047 max=92.1554 somme=10764.394
+      hessien projete (972 variables, 128 z fixes au bord, 0 faiblement actifs) : 5 plus petites v.p. = -3.776e-12 +2.437e-01 +6.223e-01 +1.197e+00 +2.801e+00  max=7.99e+03
+      (controle hessien analytique vs differences finies : err rel 1.6e-08, asymetrie 9.1e-13; 1 v.p. nulle attendue = rotation autour de l'axe)
+      reference Cambridge (fichier a 10 decimales) : max|g_theta|=4.683e-07 max|g_mer| libres=2.081e-07 bord haut/bas=64/64
+  structure candidat vs cambridge: max|ecart distances triees|=0.0055 rms=0.00050 ; max|ecart z tries| (min sur z->-z)=0.0030
+            meilleur appariement (rotation + reflexions) : 94.2 % des points a moins de 0.25a (a=0.1170), deplacement median=0.0125, 8 points a plus de 0.5a
+  coordinences candidat : bord haut/bas=64/64  interieur {5: 27, 6: 326, 7: 69}  bord {3: 42, 4: 86}
+  coordinences cambridge: bord haut/bas=64/64  interieur {5: 26, 6: 328, 7: 68}  bord {3: 42, 4: 86}
+
+----------------------------------------------------------------------------------------------------
+A3 : N=550 c=0.7  zm=0.6269116696709830756867409
+  candidat  N_annonce=550 N_lu=550  commentaire: E= 4824.9815974373714 c= 0.69999999999999996
+            residu surface max=2.327e-16  max(|z|-zm)=+3.431e-17  max(r)-1=+6.617e-17  d_min=0.095864 (2e plus petite 0.095866)
+            E_brut    =4824.98159743736893879227
+            E_certifie=4824.98159743736920881845  (certifie-brut=+2.70e-13; float64-certifie=-2.34e-12)
+  cambridge N_annonce=550 N_lu=550  commentaire: Energy of minimum      1=     4824.9876536970 first found at step     
+            residu surface max=9.527e-11  max(|z|-zm)=+2.902e-11  max(r)-1=+5.395e-11  d_min=0.095844 (2e plus petite 0.095859)
+            E_brut    =4824.98765349159985357855
+            E_certifie=4824.98765369698625035947  (certifie-brut=+2.05e-07; float64-certifie=-2.12e-12)
+  27/12     N_annonce=550 N_lu=550  commentaire: E= 4824.9873141798498 c= 0.69999999999999996
+            residu surface max=2.256e-16  max(|z|-zm)=+3.431e-17  max(r)-1=+5.905e-17  d_min=0.095847 (2e plus petite 0.095859)
+            E_brut    =4824.98731417984984072671
+            E_certifie=4824.98731417985009639386  (certifie-brut=+2.56e-13; float64-certifie=-2.10e-12)
+  Cambridge recalcule - table = -2.054e-07   (certifie - table = -1.375e-11)
+  CANDIDAT : E (10 dec.) brut=4824.9815974374 certifie=4824.9815974374  annonce=4824.9815974374  ecart brut-annonce=-3.11e-11
+  table - candidat(certifie) = 0.006056   (annonce 0.006056)   Cambridge recalcule - candidat = 0.006056
+  valeur 27/12 - candidat = 0.005717   (annonce 0.005717)   table - valeur 27/12 = 0.000340
+  [4] gradient tangent (unites d'arc) : max|g_theta|=8.949e-12  max|g_meridien| points libres=3.071e-12  violation au bord=0.000e+00
+      points au bord : haut=65 bas=65  multiplicateurs min=84.6404 max=91.8746 somme=11438.129
+      hessien projete (970 variables, 130 z fixes au bord, 0 faiblement actifs) : 5 plus petites v.p. = +1.153e-12 +3.500e-02 +5.096e-02 +2.335e-01 +3.300e-01  max=8.38e+03
+      (controle hessien analytique vs differences finies : err rel 9.2e-09, asymetrie 4.5e-13; 1 v.p. nulle attendue = rotation autour de l'axe)
+      reference Cambridge (fichier a 10 decimales) : max|g_theta|=4.677e-07 max|g_mer| libres=2.397e-07 bord haut/bas=65/65
+  structure candidat vs cambridge: max|ecart distances triees|=0.0102 rms=0.00096 ; max|ecart z tries| (min sur z->-z)=0.0993
+            meilleur appariement (rotation + reflexions) : 92.7 % des points a moins de 0.25a (a=0.1148), deplacement median=0.0090, 4 points a plus de 0.5a
+  structure candidat vs 27/12    : max|ecart distances triees|=0.0110 rms=0.00111 ; max|ecart z tries| (min sur z->-z)=0.0995
+            meilleur appariement (rotation + reflexions) : 86.0 % des points a moins de 0.25a (a=0.1148), deplacement median=0.0176, 9 points a plus de 0.5a
+  coordinences candidat : bord haut/bas=65/65  interieur {5: 20, 6: 340, 7: 60}  bord {3: 40, 4: 90}
+  coordinences cambridge: bord haut/bas=65/65  interieur {5: 20, 6: 340, 7: 60}  bord {3: 40, 4: 90}
+  coordinences 27/12    : bord haut/bas=65/65  interieur {5: 21, 6: 338, 7: 61}  bord {3: 40, 4: 90}
+
+----------------------------------------------------------------------------------------------------
+A4 : N=600 c=0.525  zm=0.6615725949978930279903904
+  candidat  N_annonce=600 N_lu=600  commentaire: E= 5718.1057687056928 c= 0.52500000000000002
+            residu surface max=2.259e-16  max(|z|-zm)=-2.799e-17  max(r)-1=+6.299e-17  d_min=0.091876 (2e plus petite 0.091876)
+            E_brut    =5718.10576870569247157914
+            E_certifie=5718.10576870569298251809  (certifie-brut=+5.11e-13; float64-certifie=-2.29e-13)
+  cambridge N_annonce=600 N_lu=600  commentaire: Energy of minimum      1=     5718.1547773799 first found at step    1
+            residu surface max=1.234e-10  max(|z|-zm)=+2.107e-12  max(r)-1=+6.596e-11  d_min=0.091846 (2e plus petite 0.091846)
+            E_brut    =5718.15477731091316098761
+            E_certifie=5718.15477737974592108232  (certifie-brut=+6.88e-08; float64-certifie=+5.99e-13)
+  27/12     N_annonce=600 N_lu=600  commentaire: E= 5718.1275129100768 c= 0.52500000000000002
+            residu surface max=2.078e-16  max(|z|-zm)=-2.799e-17  max(r)-1=+7.467e-17  d_min=0.091849 (2e plus petite 0.091852)
+            E_brut    =5718.12751291007414383658
+            E_certifie=5718.12751291007467149902  (certifie-brut=+5.28e-13; float64-certifie=-5.97e-13)
+  Cambridge recalcule - table = -6.899e-08   (certifie - table = -1.541e-10)
+  CANDIDAT : E (10 dec.) brut=5718.1057687057 certifie=5718.1057687057  annonce=5718.1057687057  ecart brut-annonce=-7.53e-12
+  table - candidat(certifie) = 0.049009   (annonce 0.049009)   Cambridge recalcule - candidat = 0.049009
+  valeur 27/12 - candidat = 0.021744   (annonce 0.021744)   table - valeur 27/12 = 0.027264
+  [4] gradient tangent (unites d'arc) : max|g_theta|=6.892e-12  max|g_meridien| points libres=2.503e-12  violation au bord=0.000e+00
+      points au bord : haut=67 bas=67  multiplicateurs min=86.5559 max=107.7685 somme=13196.787
+      hessien projete (1066 variables, 134 z fixes au bord, 0 faiblement actifs) : 5 plus petites v.p. = +2.274e-12 +2.340e-01 +4.023e-01 +1.845e+00 +9.355e+00  max=9.27e+03
+      (controle hessien analytique vs differences finies : err rel 1.3e-08, asymetrie 9.1e-13; 1 v.p. nulle attendue = rotation autour de l'axe)
+      reference Cambridge (fichier a 10 decimales) : max|g_theta|=3.222e-07 max|g_mer| libres=2.704e-07 bord haut/bas=67/67
+  structure candidat vs cambridge: max|ecart distances triees|=0.0026 rms=0.00024 ; max|ecart z tries| (min sur z->-z)=0.0028
+            meilleur appariement (rotation + reflexions) : 94.8 % des points a moins de 0.25a (a=0.1120), deplacement median=0.0100, 2 points a plus de 0.5a
+  structure candidat vs 27/12    : max|ecart distances triees|=0.0034 rms=0.00037 ; max|ecart z tries| (min sur z->-z)=0.0086
+            meilleur appariement (rotation + reflexions) : 96.8 % des points a moins de 0.25a (a=0.1120), deplacement median=0.0036, 5 points a plus de 0.5a
+  coordinences candidat : bord haut/bas=67/67  interieur {5: 26, 6: 372, 7: 68}  bord {3: 42, 4: 92}
+  coordinences cambridge: bord haut/bas=67/67  interieur {5: 27, 6: 372, 7: 65, 8: 2}  bord {3: 42, 4: 92}
+  coordinences 27/12    : bord haut/bas=67/67  interieur {5: 26, 6: 372, 7: 68}  bord {3: 42, 4: 92}
+
+====================================================================================================
+[5] TEST ADVERSE DE RETOUCHE (L-BFGS-B en (theta,z), bornes sur z ; budget 200 s par depart)
+[A1/cambridge] depart passe3/cambridge_xyz/0.70.500.xyz  N=500 c=0.7 a=0.1204  E_candidat=3797.2285854363
+[A1/cambridge]   E(fichier)=3797.3088467369  relaxation simple -> E=3797.3088467369 (nfev=20)  E-E_cand=+8.026e-02
+[A1/cambridge]   secousses independantes sigma=0.02a : +6.14e-11, +4.05e-11  (E - E_relaxe)
+[A1/cambridge]   secousses independantes sigma=0.05a : +3.18e-11, +7.23e-11  (E - E_relaxe)
+[A1/cambridge]   secousses independantes sigma=0.08a : +9.87e-11, +1.01e-10  (E - E_relaxe)
+[A1/cambridge]   secousses independantes sigma=0.12a : +1.16e-10, +1.15e-10  (E - E_relaxe)
+[A1/cambridge]   detail (sigma/a, rayon/a): essais/retours/acceptes : (0.08,None): 5/5/0 ; (0.35,2.5): 5/2/1 ; (0.12,None): 5/5/0 ; (0.5,2.5): 5/3/0 ; (0.3,4.0): 4/3/0 ; (0.15,None): 4/4/0
+[A1/cambridge]   chaine gloutonne : 28 essais, 1 acceptes ; 36 relaxations en tout, 201 s
+[A1/cambridge]   MEILLEUR atteint = 3797.2817990005 ; gain depuis depart relaxe = 0.027048 ; meilleur - candidat = +0.053214  => candidat NON atteint
+[A1/27-12] depart configurations/500_0.7.xyz  N=500 c=0.7 a=0.1204  E_candidat=3797.2285854363
+[A1/27-12]   E(fichier)=3797.2728681821  relaxation simple -> E=3797.2728681821 (nfev=1)  E-E_cand=+4.428e-02
+[A1/27-12]   secousses independantes sigma=0.02a : +5.55e-11, +5.64e-11  (E - E_relaxe)
+[A1/27-12]   secousses independantes sigma=0.05a : +6.87e-11, +4.00e-11  (E - E_relaxe)
+[A1/27-12]   secousses independantes sigma=0.08a : +5.68e-11, +3.32e-11  (E - E_relaxe)
+[A1/27-12]   secousses independantes sigma=0.12a : +4.14e-11, +5.14e-11  (E - E_relaxe)
+[A1/27-12]   detail (sigma/a, rayon/a): essais/retours/acceptes : (0.08,None): 5/5/0 ; (0.35,2.5): 5/4/0 ; (0.12,None): 5/5/0 ; (0.5,2.5): 5/2/0 ; (0.3,4.0): 4/3/0 ; (0.15,None): 4/3/0
+[A1/27-12]   chaine gloutonne : 28 essais, 0 acceptes ; 36 relaxations en tout, 205 s
+[A1/27-12]   MEILLEUR atteint = 3797.2728681821 ; gain depuis depart relaxe = 0.000000 ; meilleur - candidat = +0.044283  => candidat NON atteint
+[A2/cambridge] depart passe3/cambridge_xyz/0.525.550.xyz  N=550 c=0.525 a=0.1170  E_candidat=4600.1656470987
+[A2/cambridge]   E(fichier)=4600.1780500792  relaxation simple -> E=4600.1780500792 (nfev=16)  E-E_cand=+1.240e-02
+[A2/cambridge]   secousses independantes sigma=0.02a : +9.00e-11, +5.82e-11  (E - E_relaxe)
+[A2/cambridge]   secousses independantes sigma=0.05a : +1.33e-10, +3.82e-11  (E - E_relaxe)
+[A2/cambridge]   secousses independantes sigma=0.08a : +2.73e-11, +2.04e-10  (E - E_relaxe)
+[A2/cambridge]   secousses independantes sigma=0.12a : +4.00e-11, +4.91e-11  (E - E_relaxe)
+[A2/cambridge]   detail (sigma/a, rayon/a): essais/retours/acceptes : (0.08,None): 7/7/0 ; (0.35,2.5): 7/4/0 ; (0.12,None): 6/6/0 ; (0.5,2.5): 6/2/0 ; (0.3,4.0): 6/6/0 ; (0.15,None): 6/5/0
+[A2/cambridge]   chaine gloutonne : 38 essais, 0 acceptes ; 46 relaxations en tout, 202 s
+[A2/cambridge]   MEILLEUR atteint = 4600.1780500792 ; gain depuis depart relaxe = 0.000000 ; meilleur - candidat = +0.012403  => candidat NON atteint
+[A3/cambridge] depart passe3/cambridge_xyz/0.70.550.xyz  N=550 c=0.7 a=0.1148  E_candidat=4824.9815974374
+[A3/cambridge]   E(fichier)=4824.9876536970  relaxation simple -> E=4824.9876536970 (nfev=9)  E-E_cand=+6.056e-03
+[A3/cambridge]   secousses independantes sigma=0.02a : +8.81e-10, +1.35e-10  (E - E_relaxe)
+[A3/cambridge]   secousses independantes sigma=0.05a : +3.18e-10, +5.04e-10  (E - E_relaxe)
+[A3/cambridge]   secousses independantes sigma=0.08a : +8.64e-11, +1.67e-09  (E - E_relaxe)
+[A3/cambridge]   secousses independantes sigma=0.12a : +5.91e-11, +3.20e-10  (E - E_relaxe)
+[A3/cambridge]   detail (sigma/a, rayon/a): essais/retours/acceptes : (0.08,None): 4/4/0 ; (0.35,2.5): 4/4/0 ; (0.12,None): 4/4/0 ; (0.5,2.5): 4/2/0 ; (0.3,4.0): 3/2/0 ; (0.15,None): 3/2/0
+[A3/cambridge]   chaine gloutonne : 22 essais, 0 acceptes ; 30 relaxations en tout, 200 s
+[A3/cambridge]   MEILLEUR atteint = 4824.9876536970 ; gain depuis depart relaxe = 0.000000 ; meilleur - candidat = +0.006056  => candidat NON atteint
+[A3/27-12] depart configurations/550_0.7.xyz  N=550 c=0.7 a=0.1148  E_candidat=4824.9815974374
+[A3/27-12]   E(fichier)=4824.9873141798  relaxation simple -> E=4824.9873141798 (nfev=1)  E-E_cand=+5.717e-03
+[A3/27-12]   secousses independantes sigma=0.02a : +3.44e-10, +6.19e-10  (E - E_relaxe)
+[A3/27-12]   secousses independantes sigma=0.05a : +2.63e-10, +2.74e-10  (E - E_relaxe)
+[A3/27-12]   secousses independantes sigma=0.08a : +5.88e-10, +1.10e-10  (E - E_relaxe)
+[A3/27-12]   secousses independantes sigma=0.12a : +2.12e-10, +8.63e-10  (E - E_relaxe)
+[A3/27-12]   detail (sigma/a, rayon/a): essais/retours/acceptes : (0.08,None): 4/4/0 ; (0.35,2.5): 3/1/0 ; (0.12,None): 3/3/0 ; (0.5,2.5): 3/2/0 ; (0.3,4.0): 3/2/0 ; (0.15,None): 3/3/0
+[A3/27-12]   chaine gloutonne : 19 essais, 0 acceptes ; 27 relaxations en tout, 204 s
+[A3/27-12]   MEILLEUR atteint = 4824.9873141798 ; gain depuis depart relaxe = 0.000000 ; meilleur - candidat = +0.005717  => candidat NON atteint
+[A4/cambridge] depart passe3/cambridge_xyz/0.525.600.xyz  N=600 c=0.525 a=0.1120  E_candidat=5718.1057687057
+[A4/cambridge]   E(fichier)=5718.1547773797  relaxation simple -> E=5718.1547773797 (nfev=9)  E-E_cand=+4.901e-02
+[A4/cambridge]   secousses independantes sigma=0.02a : +5.09e-11, +8.00e-11  (E - E_relaxe)
+[A4/cambridge]   secousses independantes sigma=0.05a : +6.37e-11, +5.46e-11  (E - E_relaxe)
+[A4/cambridge]   secousses independantes sigma=0.08a : +6.09e-11, +5.28e-11  (E - E_relaxe)
+[A4/cambridge]   secousses independantes sigma=0.12a : +3.46e-11, +6.20e-10  (E - E_relaxe)
+[A4/cambridge]   detail (sigma/a, rayon/a): essais/retours/acceptes : (0.08,None): 5/5/0 ; (0.35,2.5): 4/4/0 ; (0.12,None): 4/4/0 ; (0.5,2.5): 4/1/0 ; (0.3,4.0): 4/2/0 ; (0.15,None): 4/4/0
+[A4/cambridge]   chaine gloutonne : 25 essais, 0 acceptes ; 33 relaxations en tout, 204 s
+[A4/cambridge]   MEILLEUR atteint = 5718.1547773797 ; gain depuis depart relaxe = 0.000000 ; meilleur - candidat = +0.049009  => candidat NON atteint
+[A4/27-12] depart configurations/600_0.525.xyz  N=600 c=0.525 a=0.1120  E_candidat=5718.1057687057
+[A4/27-12]   E(fichier)=5718.1275129101  relaxation simple -> E=5718.1275129101 (nfev=1)  E-E_cand=+2.174e-02
+[A4/27-12]   secousses independantes sigma=0.02a : +4.55e-11, +1.66e-10  (E - E_relaxe)
+[A4/27-12]   secousses independantes sigma=0.05a : +5.28e-11, +1.20e-10  (E - E_relaxe)
+[A4/27-12]   secousses independantes sigma=0.08a : +1.55e-11, +9.82e-11  (E - E_relaxe)
+[A4/27-12]   secousses independantes sigma=0.12a : +2.49e-10, +1.49e-10  (E - E_relaxe)
+[A4/27-12]   detail (sigma/a, rayon/a): essais/retours/acceptes : (0.08,None): 5/5/0 ; (0.35,2.5): 5/5/0 ; (0.12,None): 5/5/0 ; (0.5,2.5): 4/0/0 ; (0.3,4.0): 4/3/0 ; (0.15,None): 4/3/0
+[A4/27-12]   chaine gloutonne : 27 essais, 0 acceptes ; 35 relaxations en tout, 203 s
+[A4/27-12]   MEILLEUR atteint = 5718.1275129101 ; gain depuis depart relaxe = 0.000000 ; meilleur - candidat = +0.021744  => candidat NON atteint
+    (duree test 5 : 406 s)
+    temoin : candidat relaxe par mon minimiseur
+      A1: E apres relaxation - E candidat = -1.82e-12 ; deplacement max = 0.00e+00 ; nfev=1
+      A2: E apres relaxation - E candidat = -9.09e-13 ; deplacement max = 0.00e+00 ; nfev=1
+      A3: E apres relaxation - E candidat = -2.73e-12 ; deplacement max = 0.00e+00 ; nfev=1
+      A4: E apres relaxation - E candidat = +0.00e+00 ; deplacement max = 0.00e+00 ; nfev=1
+
+====================================================================================================
+SYNTHESE
+  A1 : valeur table=OK | E annoncee=OK | ecart table=OK | ecart 27/12=OK | fichier Cambridge redonne la table=OK | minimum local=OK (grad max 7.0e-12) | retouche simple atteint le candidat=non  ==> CONFIRMEE
+  A2 : valeur table=OK | E annoncee=OK | ecart table=OK | ecart 27/12=OK | fichier Cambridge redonne la table=OK | minimum local=OK (grad max 5.0e-12) | retouche simple atteint le candidat=non  ==> CONFIRMEE
+  A3 : valeur table=OK | E annoncee=OK | ecart table=OK | ecart 27/12=OK | fichier Cambridge redonne la table=OK | minimum local=OK (grad max 8.9e-12) | retouche simple atteint le candidat=non  ==> CONFIRMEE
+  A4 : valeur table=OK | E annoncee=OK | ecart table=OK | ecart 27/12=OK | fichier Cambridge redonne la table=OK | minimum local=OK (grad max 6.9e-12) | retouche simple atteint le candidat=non  ==> CONFIRMEE
+duree totale : 448 s
